@@ -20,6 +20,11 @@ section{padding:clamp(4rem,8vw,7.5rem) var(--gut)}
 .skip:focus{left:1rem;top:1rem}
 .button{display:inline-flex;align-items:center;min-height:52px;margin-top:1.6rem;padding:.6rem 1.5rem;border-radius:14px;background:#fff;color:#14203f;font-weight:700;text-decoration:none}
 .button:hover{background:#ffce4f}
+.test .steps .social-title{margin-top:1.5rem;font-weight:700;color:var(--ink)}
+.social{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:.8rem 0 0;padding:0}
+.social a{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.6rem;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.social a:hover{background:#ffce4f;color:#14203f}
+.social svg{flex:none;width:22px;height:22px}
 .sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 
 /* The sun: --p is the part of the goals ticked, 0 to 1. Lengths are in the drawing's own units. */
@@ -92,7 +97,6 @@ dd{margin:.35rem 0 0;max-width:36rem}
 .steps ol{margin:0;padding-left:1.3rem;display:grid;gap:.8rem}
 .steps li::marker{font-weight:700;color:var(--key)}
 .test .steps p{font-size:1rem;margin:1.1rem 0 0;color:var(--soft)}
-.steps a{display:inline-block;padding:.5rem 0;margin-right:1.75rem;font-weight:600}
 footer{display:flex;flex-wrap:wrap;gap:.75rem 2rem;padding:2rem var(--gut);background:#14203f;color:#fff}
 footer span{margin-right:auto}
 footer a{color:#fff}
@@ -116,5 +120,5 @@ footer a{color:#fff}
   .year [aria-pressed=true] b{font:inherit}
   .row{grid-template-columns:repeat(2,1fr);gap:2.5rem 1.25rem}
 }
-@media(max-width:480px){.row p{font-size:.98rem;line-height:1.5}.row h3{font-size:1.35rem}}
+@media(max-width:480px){.social{grid-template-columns:1fr}.row p{font-size:.98rem;line-height:1.5}.row h3{font-size:1.35rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
